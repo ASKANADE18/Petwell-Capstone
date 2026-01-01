@@ -1,0 +1,35 @@
+{
+  "name": "petwell",
+  "license": "0BSD",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.8.5",
+    "@react-navigation/native": "^7.1.19",
+    "@react-navigation/native-stack": "^7.6.2",
+    "axios": "^1.13.2",
+    "expo": "~54.0.20",
+    "expo-document-picker": "~14.0.7",
+    "expo-secure-store": "~15.0.7",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-calendars": "^1.1313.0",
+    "react-native-element-dropdown": "^2.12.4",
+    "react-native-paper": "^5.14.5",
+    "react-native-plotly": "^6.0.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.15.0",
+    "react-native-webview": "13.15.0",
+    "expo-image-picker": "~17.0.8",
+    "@react-native-community/datetimepicker": "8.4.4"
+  },
+  "private": true
+}
